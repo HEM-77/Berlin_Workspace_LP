@@ -8,10 +8,11 @@ export default function ToolGrid() {
       className="px-4 pb-10 pt-10 sm:pb-12 lg:pb-14"
     >
       <div className="mx-auto flex max-w-5xl flex-wrap justify-center gap-8">
-        {tools.map((tool) => (
+        {tools.map((tool, i) => (
           <div
             key={tool.id}
-            className="w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)]"
+            className="w-full motion-safe:animate-fade-up sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)]"
+            style={{ animationDelay: `${520 + i * 90}ms` }}
           >
             <ToolCard tool={tool} />
           </div>

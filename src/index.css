@@ -9,6 +9,17 @@
 }
 
 @layer utilities {
+  /* Soft brand-lit stage behind the hero headline — gives the message
+     presence and depth so it never floats on flat white. */
+  .hero-stage-light {
+    background-image: radial-gradient(
+      closest-side,
+      rgba(228, 0, 43, 0.06),
+      rgba(228, 0, 43, 0.02) 46%,
+      transparent 74%
+    );
+  }
+
   /* A delicate accent thread for the footer that echoes the five application
      colours (emerald → blue → red → amber → violet), fading softly at both
      ends so it reads as a refined detail, never a banner. */

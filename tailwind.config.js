@@ -53,9 +53,24 @@ export default {
           "0%": { opacity: "0", transform: "translateY(8px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
         },
+        "clip-reveal": {
+          "0%": { clipPath: "inset(0 100% 0 0)" },
+          "100%": { clipPath: "inset(0 0 0 0)" },
+        },
+        breathe: {
+          "0%, 100%": { opacity: "0.7" },
+          "50%": { opacity: "1" },
+        },
+        "live-ping": {
+          "0%": { transform: "scale(1)", opacity: "0.5" },
+          "70%, 100%": { transform: "scale(2.4)", opacity: "0" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "clip-reveal": "clip-reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) both",
+        breathe: "breathe 13s ease-in-out infinite",
+        "live-ping": "live-ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite",
       },
     },
   },
