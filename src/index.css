@@ -1,3 +1,42 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer utilities {
+  /* A delicate accent thread for the footer that echoes the five application
+     colours (emerald → blue → red → amber → violet), fading softly at both
+     ends so it reads as a refined detail, never a banner. */
+  .footer-accent-line {
+    background-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(16, 185, 129, 0.5) 20%,
+      rgba(37, 99, 235, 0.5) 38%,
+      rgba(228, 0, 43, 0.55) 55%,
+      rgba(217, 119, 6, 0.5) 72%,
+      rgba(124, 58, 237, 0.5) 90%,
+      transparent 100%
+    );
+  }
+
+  /* Ambient workspace atmosphere. Soft, low-opacity Berlin-red radial glows
+     behind the hero (upper page) and the application area (mid page), plus a
+     barely-there dot texture. Every layer is faint and readability-safe —
+     lighting, never colour. */
+  .bg-workspace-ambient {
+    background-image:
+      radial-gradient(64% 48% at 50% -8%, rgba(228, 0, 43, 0.03) 0%, transparent 72%),
+      radial-gradient(38% 26% at 84% 44%, rgba(124, 58, 237, 0.035) 0%, transparent 66%),
+      radial-gradient(40% 28% at 12% 58%, rgba(16, 185, 129, 0.03) 0%, transparent 68%),
+      radial-gradient(44% 26% at 66% 82%, rgba(245, 158, 11, 0.028) 0%, transparent 70%),
+      radial-gradient(circle at 1px 1px, rgba(15, 15, 15, 0.03) 1px, transparent 0);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 32px 32px;
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  }
+}
