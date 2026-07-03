@@ -20,7 +20,7 @@ export default function Hero() {
           <span className="block motion-safe:animate-fade-up [animation-delay:90ms]">
             One Platform.
           </span>
-          <span className="inline-block bg-gradient-to-r from-berlin-ink via-berlin-red-dark to-berlin-red bg-clip-text text-transparent motion-safe:animate-clip-reveal [animation-delay:220ms]">
+          <span className="inline-block bg-gradient-to-r from-berlin-ink via-berlin-red-dark to-berlin-red bg-clip-text pb-[0.12em] text-transparent motion-safe:animate-clip-reveal [animation-delay:220ms]">
             Every AI Application.
           </span>
         </h1>
