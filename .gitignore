@@ -16,6 +16,8 @@ dist-ssr
 .env
 .env.*
 !.env.example
+# Public (non-secret) tool URLs committed for the Vercel build:
+!.env.production
 
 # Editor directories and files
 .vscode/*
