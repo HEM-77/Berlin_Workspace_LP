@@ -49,13 +49,13 @@ export default {
         premium: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
       keyframes: {
-        "fade-up": {
-          "0%": { opacity: "0", transform: "translateY(8px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
+        "blur-rise": {
+          "0%": { opacity: "0", transform: "translateY(12px)", filter: "blur(8px)" },
+          "100%": { opacity: "1", transform: "translateY(0)", filter: "blur(0)" },
         },
-        "clip-reveal": {
-          "0%": { clipPath: "inset(0 100% 0 0)" },
-          "100%": { clipPath: "inset(0 0 0 0)" },
+        "fade-in": {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
         },
         breathe: {
           "0%, 100%": { opacity: "0.7" },
@@ -67,8 +67,8 @@ export default {
         },
       },
       animation: {
-        "fade-up": "fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both",
-        "clip-reveal": "clip-reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "blur-rise": "blur-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards",
+        "fade-in": "fade-in 0.6s ease-out both",
         breathe: "breathe 13s ease-in-out infinite",
         "live-ping": "live-ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite",
       },

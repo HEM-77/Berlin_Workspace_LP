@@ -11,8 +11,8 @@ export default function ToolGrid() {
         {tools.map((tool, i) => (
           <div
             key={tool.id}
-            className="w-full motion-safe:animate-fade-up sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)]"
-            style={{ animationDelay: `${520 + i * 90}ms` }}
+            className="w-full motion-safe:animate-blur-rise sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)]"
+            style={{ animationDelay: `${880 + i * 130}ms` }}
           >
             <ToolCard tool={tool} />
           </div>
