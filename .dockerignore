@@ -1,0 +1,14 @@
+# Keep the build context small and reproducible.
+node_modules
+dist
+.git
+.gitignore
+*.log
+npm-debug.log*
+.vscode
+.idea
+.DS_Store
+
+# Local-only env overrides (the committed .env.production carries the real URLs).
+.env.local
+.env.*.local
